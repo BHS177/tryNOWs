@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-fr="Prochain Projet - Villa Moderne | Ste El EZDIHAR" data-en="Next Project - Modern Villa | Ste El EZDIHAR">Prochain Projet - Villa Moderne | Ste El EZDIHAR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="loading-logo-image">
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="logo-image">
+            </div>
+            
+            <!-- Mobile Page Title -->
+            <div class="mobile-page-title" data-fr="Prochain Projet" data-en="Next Project">Prochain Projet</div>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="products.html" class="nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                <a href="about.html" class="nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                <a href="contact.html" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+            </nav>
+            
+            <div class="language-dropdown">
+                <button class="language-btn">Languages ▼</button>
+                <div class="language-options">
+                    <button class="language-option active" data-lang="fr">Français</button>
+                    <button class="language-option" data-lang="en">English</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Drawer -->
+        <div class="mobile-menu-drawer" aria-hidden="true">
+            <div class="mobile-menu-backdrop"></div>
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <button class="mobile-menu-close" aria-label="Close mobile menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <nav class="mobile-navigation">
+                    <a href="index.html" class="mobile-nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                    <a href="products.html" class="mobile-nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                    <a href="about.html" class="mobile-nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                    <a href="contact.html" class="mobile-nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+                </nav>
+                <div class="mobile-language-section">
+                    <span class="mobile-language-label" data-fr="Langue" data-en="Language">Langue</span>
+                    <div class="mobile-language-buttons">
+                        <button class="mobile-lang-btn active" data-lang="fr">Français</button>
+                        <button class="mobile-lang-btn" data-lang="en">English</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="project-hero">
+        <div class="hero-background">
+            <div class="floating-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="project-info">
+                    <h1 class="project-title" data-fr="Villa Moderne" data-en="Modern Villa">Villa Moderne</h1>
+                    <p class="project-subtitle" data-fr="Belgique - Prochain Projet" data-en="Belgium - Next Project">Belgique - Prochain Projet</p>
+                    <div class="project-stats">
+                        <div class="stat">
+                            <span class="stat-number">2027</span>
+                            <span class="stat-label" data-fr="Année" data-en="Year">Année</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">450</span>
+                            <span class="stat-label" data-fr="m²" data-en="m²">m²</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label" data-fr="Pièces" data-en="Rooms">Pièces</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-image-container">
+                    <div class="project-image-wrapper">
+                        <div class="image-loading">
+                            <div class="loading-spinner"></div>
+                            <span data-fr="Chargement..." data-en="Loading...">Chargement...</span>
+                        </div>
+                        <img src="next-project.jpg" alt="Villa Moderne" class="project-hero-image" 
+                             onload="this.style.opacity='1'; this.parentElement.querySelector('.image-loading').style.display='none';" 
+                             onerror="retryImageLoad(this);">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Used Section -->
+    <section class="products-used-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Produits Utilisés" data-en="Products Used">Produits Utilisés</h2>
+                <p class="section-subtitle" data-fr="Découvrez les portes et fenêtres de haute qualité utilisées dans ce projet" data-en="Discover the high-quality doors and windows used in this project">Découvrez les portes et fenêtres de haute qualité utilisées dans ce projet</p>
+            </div>
+
+            <div class="products-showcase">
+                <!-- Doors Section -->
+                <div class="product-category">
+                    <h3 class="category-title" data-fr="Portes" data-en="Doors">Portes</h3>
+                    <div class="products-grid">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="door-1.jpg" alt="Porte d'entrée" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Porte d'entrée principale" data-en="Main entrance door">Porte d'entrée principale</h4>
+                                <p class="product-description" data-fr="Porte en aluminium avec vitrage isolant" data-en="Aluminum door with insulating glazing">Porte en aluminium avec vitrage isolant</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="Aluminium" data-en="Aluminum">Aluminium</span>
+                                    <span class="spec" data-fr="Double vitrage" data-en="Double glazing">Double vitrage</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="door-2.jpg" alt="Porte intérieure" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Portes intérieures" data-en="Interior doors">Portes intérieures</h4>
+                                <p class="product-description" data-fr="Portes coulissantes en verre" data-en="Sliding glass doors">Portes coulissantes en verre</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="Verre trempé" data-en="Tempered glass">Verre trempé</span>
+                                    <span class="spec" data-fr="Système coulissant" data-en="Sliding system">Système coulissant</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="door-3.jpg" alt="Porte-fenêtre" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Portes-fenêtres" data-en="French doors">Portes-fenêtres</h4>
+                                <p class="product-description" data-fr="Portes-fenêtres ouvrantes" data-en="Opening French doors">Portes-fenêtres ouvrantes</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="PVC" data-en="PVC">PVC</span>
+                                    <span class="spec" data-fr="Triple vitrage" data-en="Triple glazing">Triple vitrage</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows Section -->
+                <div class="product-category">
+                    <h3 class="category-title" data-fr="Fenêtres" data-en="Windows">Fenêtres</h3>
+                    <div class="products-grid">
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="window-1.jpg" alt="Fenêtre coulissante" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Fenêtres coulissantes" data-en="Sliding windows">Fenêtres coulissantes</h4>
+                                <p class="product-description" data-fr="Fenêtres coulissantes en aluminium" data-en="Aluminum sliding windows">Fenêtres coulissantes en aluminium</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="Aluminium" data-en="Aluminum">Aluminium</span>
+                                    <span class="spec" data-fr="Double vitrage" data-en="Double glazing">Double vitrage</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="window-2.jpg" alt="Fenêtre à guillotine" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Fenêtres à guillotine" data-en="Sash windows">Fenêtres à guillotine</h4>
+                                <p class="product-description" data-fr="Fenêtres classiques à guillotine" data-en="Classic sash windows">Fenêtres classiques à guillotine</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="PVC" data-en="PVC">PVC</span>
+                                    <span class="spec" data-fr="Isolation thermique" data-en="Thermal insulation">Isolation thermique</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-image">
+                                <img src="window-3.jpg" alt="Baie vitrée" class="product-img">
+                                <div class="product-overlay">
+                                    <div class="overlay-content">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h4 class="product-name" data-fr="Baies vitrées" data-en="Picture windows">Baies vitrées</h4>
+                                <p class="product-description" data-fr="Grandes baies vitrées fixes" data-en="Large fixed picture windows">Grandes baies vitrées fixes</p>
+                                <div class="product-specs">
+                                    <span class="spec" data-fr="Aluminium" data-en="Aluminum">Aluminium</span>
+                                    <span class="spec" data-fr="Triple vitrage" data-en="Triple glazing">Triple vitrage</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Section -->
+    <section class="project-details">
+        <div class="container">
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-fr="Type de Projet" data-en="Project Type">Type de Projet</h3>
+                    <p data-fr="Villa résidentielle moderne" data-en="Modern residential villa">Villa résidentielle moderne</p>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3 data-fr="Durée" data-en="Duration">Durée</h3>
+                    <p data-fr="8 mois" data-en="8 months">8 mois</p>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-fr="Équipe" data-en="Team">Équipe</h3>
+                    <p data-fr="15 professionnels" data-en="15 professionals">15 professionnels</p>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 data-fr="Qualité" data-en="Quality">Qualité</h3>
+                    <p data-fr="Premium" data-en="Premium">Premium</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="project-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-fr="Intéressé par ce projet ?" data-en="Interested in this project?">Intéressé par ce projet ?</h2>
+                <p data-fr="Contactez-nous pour discuter de votre projet similaire" data-en="Contact us to discuss your similar project">Contactez-nous pour discuter de votre projet similaire</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="cta-btn primary" data-fr="Nous Contacter" data-en="Contact Us">Nous Contacter</a>
+                    <a href="products.html" class="cta-btn secondary" data-fr="Voir Nos Produits" data-en="View Our Products">Voir Nos Produits</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="next-project.js"></script>
+</body>
+</html> 

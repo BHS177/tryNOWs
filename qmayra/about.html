@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-fr="À propos de nous - Ste El EZDIHAR" data-en="About Us - Ste El EZDIHAR">À propos de nous - Ste El EZDIHAR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="about-page">
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="loading-logo-image">
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="logo-image">
+            </div>
+            
+            <!-- Mobile Page Title -->
+            <div class="mobile-page-title" data-fr="Notre Carrière" data-en="Our Carrier">Notre Carrière</div>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="products.html" class="nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                <a href="about.html" class="nav-link active" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                <a href="contact.html" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+            </nav>
+            
+            <div class="language-dropdown">
+                <button class="language-btn">Languages ▼</button>
+                <div class="language-options">
+                    <button class="language-option active" data-lang="fr">Français</button>
+                    <button class="language-option" data-lang="en">English</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Drawer -->
+        <div class="mobile-menu-drawer" aria-hidden="true">
+            <div class="mobile-menu-backdrop"></div>
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <button class="mobile-menu-close" aria-label="Close mobile menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <nav class="mobile-navigation">
+                    <a href="index.html" class="mobile-nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                    <a href="products.html" class="mobile-nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                    <a href="about.html" class="mobile-nav-link active" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                    <a href="contact.html" class="mobile-nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+                </nav>
+                <div class="mobile-language-section">
+                    <span class="mobile-language-label" data-fr="Langue" data-en="Language">Langue</span>
+                    <div class="mobile-language-buttons">
+                        <button class="mobile-lang-btn active" data-lang="fr">Français</button>
+                        <button class="mobile-lang-btn" data-lang="en">English</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Content Section -->
+    <main class="about-content">
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <div class="hero-background">
+                <div class="cgi-elements">
+                    <!-- CGI Doors -->
+                    <div class="cgi-door door-1">
+                        <div class="door-frame"></div>
+                        <div class="door-panel"></div>
+                        <div class="door-handle"></div>
+                        <div class="door-reflection"></div>
+                    </div>
+                    <div class="cgi-door door-2">
+                        <div class="door-frame"></div>
+                        <div class="door-panel"></div>
+                        <div class="door-handle"></div>
+                        <div class="door-reflection"></div>
+                    </div>
+                    
+                    <!-- CGI Windows -->
+                    <div class="cgi-window window-1">
+                        <div class="window-frame"></div>
+                        <div class="window-glass"></div>
+                        <div class="window-reflection"></div>
+                    </div>
+                    <div class="cgi-window window-2">
+                        <div class="window-frame"></div>
+                        <div class="window-glass"></div>
+                        <div class="window-reflection"></div>
+                    </div>
+                    <div class="cgi-window window-3">
+                        <div class="window-frame"></div>
+                        <div class="window-glass"></div>
+                        <div class="window-reflection"></div>
+                    </div>
+                    
+                    <!-- Floating Particles -->
+                    <div class="particle particle-1"></div>
+                    <div class="particle particle-2"></div>
+                    <div class="particle particle-3"></div>
+                    <div class="particle particle-4"></div>
+                    <div class="particle particle-5"></div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-fr="Notre Histoire" data-en="Our Story">Notre Histoire</h1>
+                    <p class="hero-subtitle" data-fr="Plus de 20 ans d'excellence dans la construction et l'innovation" data-en="Over 20 years of excellence in construction and innovation">Plus de 20 ans d'excellence dans la construction et l'innovation</p>
+                    <div class="hero-accent-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Owner Section -->
+        <section class="owner-section">
+            <div class="container">
+                <div class="owner-content">
+                    <div class="owner-image">
+                        <div class="owner-photo-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="owner-badge">
+                            <span data-fr="Fondateur & PDG" data-en="Founder & CEO">Fondateur & PDG</span>
+                        </div>
+                    </div>
+                    <div class="owner-info">
+                        <h2 class="owner-name">Mohamed Ben Jha</h2>
+                        <p class="owner-description" data-fr="Visionnaire et entrepreneur passionné, Mohamed Ben Jha a fondé Ste El EZDIHAR avec une vision claire : transformer l'industrie de la construction en Tunisie en offrant des solutions innovantes et durables. Avec plus de deux décennies d'expérience, il dirige notre entreprise vers l'excellence et l'innovation continue." data-en="Visionary and passionate entrepreneur, Mohamed Ben Jha founded Ste El EZDIHAR with a clear vision: to transform the construction industry in Tunisia by offering innovative and sustainable solutions. With over two decades of experience, he leads our company towards excellence and continuous innovation.">
+                            Visionnaire et entrepreneur passionné, Mohamed Ben Jha a fondé Ste El EZDIHAR avec une vision claire : transformer l'industrie de la construction en Tunisie en offrant des solutions innovantes et durables. Avec plus de deux décennies d'expérience, il dirige notre entreprise vers l'excellence et l'innovation continue.
+                        </p>
+                        <div class="owner-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">25+</div>
+                                <div class="stat-label" data-fr="Années d'expérience" data-en="Years of experience">Années d'expérience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label" data-fr="Projets réalisés" data-en="Projects completed">Projets réalisés</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label" data-fr="Satisfaction client" data-en="Client satisfaction">Satisfaction client</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Values Section -->
+        <section class="values-section">
+            <div class="container">
+                <h2 class="section-title" data-fr="Nos Valeurs" data-en="Our Values">Nos Valeurs</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 data-fr="Excellence" data-en="Excellence">Excellence</h3>
+                        <p data-fr="Nous visons l'excellence dans chaque projet, en nous assurant que chaque détail répond aux plus hauts standards de qualité." data-en="We strive for excellence in every project, ensuring every detail meets the highest quality standards.">
+                            Nous visons l'excellence dans chaque projet, en nous assurant que chaque détail répond aux plus hauts standards de qualité.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 data-fr="Innovation" data-en="Innovation">Innovation</h3>
+                        <p data-fr="Nous adoptons les dernières technologies et méthodes pour offrir des solutions modernes et efficaces." data-en="We embrace the latest technologies and methods to deliver modern and efficient solutions.">
+                            Nous adoptons les dernières technologies et méthodes pour offrir des solutions modernes et efficaces.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 data-fr="Confiance" data-en="Trust">Confiance</h3>
+                        <p data-fr="La confiance de nos clients est notre plus grande récompense. Nous construisons des relations durables basées sur la transparence." data-en="Our clients' trust is our greatest reward. We build lasting relationships based on transparency.">
+                            La confiance de nos clients est notre plus grande récompense. Nous construisons des relations durables basées sur la transparence.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 data-fr="Durabilité" data-en="Sustainability">Durabilité</h3>
+                        <p data-fr="Nous nous engageons pour un avenir durable en utilisant des matériaux écologiques et des pratiques respectueuses de l'environnement." data-en="We are committed to a sustainable future by using eco-friendly materials and environmentally responsible practices.">
+                            Nous nous engageons pour un avenir durable en utilisant des matériaux écologiques et des pratiques respectueuses de l'environnement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section">
+            <div class="container">
+                <h2 class="section-title" data-fr="Notre Parcours" data-en="Our Journey">Notre Parcours</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3 data-fr="2003 - Fondation" data-en="2003 - Foundation">2003 - Fondation</h3>
+                            <p data-fr="Mohamed Ben Jha fonde Ste El EZDIHAR avec une vision de révolutionner l'industrie de la construction en Tunisie." data-en="Mohamed Ben Jha founds Ste El EZDIHAR with a vision to revolutionize the construction industry in Tunisia.">
+                                Mohamed Ben Jha fonde Ste El EZDIHAR avec une vision de révolutionner l'industrie de la construction en Tunisie.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3 data-fr="2010 - Expansion" data-en="2010 - Expansion">2010 - Expansion</h3>
+                            <p data-fr="L'entreprise s'étend à de nouveaux marchés et commence à exporter ses produits vers d'autres pays d'Afrique du Nord." data-en="The company expands to new markets and begins exporting its products to other North African countries.">
+                                L'entreprise s'étend à de nouveaux marchés et commence à exporter ses produits vers d'autres pays d'Afrique du Nord.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3 data-fr="2018 - Innovation" data-en="2018 - Innovation">2018 - Innovation</h3>
+                            <p data-fr="Lancement de nouvelles lignes de produits innovants et adoption de technologies de pointe dans nos processus de fabrication." data-en="Launch of innovative new product lines and adoption of cutting-edge technologies in our manufacturing processes.">
+                                Lancement de nouvelles lignes de produits innovants et adoption de technologies de pointe dans nos processus de fabrication.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3 data-fr="2023 - Leadership" data-en="2023 - Leadership">2023 - Leadership</h3>
+                            <p data-fr="Ste El EZDIHAR devient un leader reconnu dans l'industrie de la construction, avec une réputation d'excellence et d'innovation." data-en="Ste El EZDIHAR becomes a recognized leader in the construction industry, with a reputation for excellence and innovation.">
+                                Ste El EZDIHAR devient un leader reconnu dans l'industrie de la construction, avec une réputation d'excellence et d'innovation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <div class="container">
+                <h2 class="section-title" data-fr="Notre Équipe" data-en="Our Team">Notre Équipe</h2>
+                
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 data-fr="Équipe Technique" data-en="Technical Team">Équipe Technique</h3>
+                        <p data-fr="Ingénieurs et techniciens qualifiés" data-en="Qualified engineers and technicians">Ingénieurs et techniciens qualifiés</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 data-fr="Équipe Commerciale" data-en="Sales Team">Équipe Commerciale</h3>
+                        <p data-fr="Conseillers experts en solutions" data-en="Expert solution advisors">Conseillers experts en solutions</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 data-fr="Équipe Support" data-en="Support Team">Équipe Support</h3>
+                        <p data-fr="Service client et support technique" data-en="Customer service and technical support">Service client et support technique</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="about-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 data-fr="Prêt à commencer votre projet ?" data-en="Ready to start your project?">Prêt à commencer votre projet?</h2>
+                    <p data-fr="Contactez-nous pour discuter de vos besoins et découvrir comment nous pouvons vous aider à réaliser vos ambitions." data-en="Contact us to discuss your needs and discover how we can help you achieve your ambitions.">
+                        Contactez-nous pour discuter de vos besoins et découvrir comment nous pouvons vous aider à réaliser vos ambitions.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="cta-btn primary" data-fr="Nous Contacter" data-en="Contact Us">Nous Contacter</a>
+                        <a href="products.html" class="cta-btn secondary" data-fr="Voir Nos Produits" data-en="View Our Products">Voir Nos Produits</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="about.js"></script>
+</body>
+</html> 

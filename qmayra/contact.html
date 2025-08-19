@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-fr="Contact - Ste El EZDIHAR" data-en="Contact - Ste El EZDIHAR">Contact - Ste El EZDIHAR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="loading-logo-image">
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="logo-image">
+            </div>
+            
+            <!-- Mobile Page Title -->
+            <div class="mobile-page-title" data-fr="Contact" data-en="Contact Us">Contact</div>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="products.html" class="nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                <a href="about.html" class="nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                <a href="contact.html" class="nav-link active" data-fr="Contact" data-en="Contact">Contact</a>
+            </nav>
+            
+            <div class="language-dropdown">
+                <button class="language-btn">Languages ▼</button>
+                <div class="language-options">
+                    <button class="language-option active" data-lang="fr">Français</button>
+                    <button class="language-option" data-lang="en">English</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Drawer -->
+        <div class="mobile-menu-drawer" aria-hidden="true">
+            <div class="mobile-menu-backdrop"></div>
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <button class="mobile-menu-close" aria-label="Close mobile menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <nav class="mobile-navigation">
+                    <a href="index.html" class="mobile-nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                    <a href="products.html" class="mobile-nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                    <a href="about.html" class="mobile-nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                    <a href="contact.html" class="mobile-nav-link active" data-fr="Contact" data-en="Contact">Contact</a>
+                </nav>
+                <div class="mobile-language-section">
+                    <span class="mobile-language-label" data-fr="Langue" data-en="Language">Langue</span>
+                    <div class="mobile-language-buttons">
+                        <button class="mobile-lang-btn active" data-lang="fr">Français</button>
+                        <button class="mobile-lang-btn" data-lang="en">English</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Content Section -->
+    <main class="contact-content">
+        <div class="container">
+
+
+            <div class="contact-grid">
+                <!-- Contact Methods -->
+                <div class="contact-methods">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3 data-fr="Téléphone" data-en="Phone">Téléphone</h3>
+                        <a href="tel:+21652286627" class="contact-btn" data-fr="Appeler maintenant" data-en="Call now">
+                            <i class="fas fa-phone"></i>
+                            <span data-fr="Appeler maintenant" data-en="Call now">Appeler maintenant</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3 data-fr="WhatsApp" data-en="WhatsApp">WhatsApp</h3>
+                        <a href="https://wa.me/21628118910?text=Bonjour%20!%20Je%20suis%20intéressé%20par%20vos%20produits.." target="_blank" class="contact-btn whatsapp-btn" data-fr="Envoyer un message" data-en="Send message">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-fr="Envoyer un message" data-en="Send message">Envoyer un message</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 data-fr="Email" data-en="Email">Email</h3>
+                        <a href="mailto:contact@steel-ezdihar.com" class="contact-btn" data-fr="Envoyer un email" data-en="Send email">
+                            <i class="fas fa-envelope"></i>
+                            <span data-fr="Envoyer un email" data-en="Send email">Envoyer un email</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 data-fr="Horaires d'ouverture" data-en="Opening Hours">Horaires d'ouverture</h3>
+                        <div class="opening-hours">
+                            <div class="hours-row">
+                                <span class="days" data-fr="Lun - Sam" data-en="Mon - Sat">Lun - Sam</span>
+                                <span class="time" data-fr="8h00 - 20h00" data-en="8:00 AM - 8:00 PM">8h00 - 20h00</span>
+                            </div>
+                            <div class="hours-row">
+                                <span class="days" data-fr="Dimanche" data-en="Sunday">Dimanche</span>
+                                <span class="time" data-fr="8h00 - 19h00" data-en="8:00 AM - 19:00 PM">8h00 - 19h00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Section -->
+                <div class="map-section">
+                    <h2 data-fr="Notre localisation" data-en="Our Location">Notre localisation</h2>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12764.8257883!2d10.6199302!3d35.802055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd8b835234c709%3A0x366a95abdd405cf9!2sSte%20El%20Ezdihar!5e0!3m2!1sfr!2stn!4v1701234567890!5m2!1sfr!2stn"
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="address-info">
+                        <h3 data-fr="Adresse" data-en="Address">Adresse</h3>
+                        <p data-fr="Sousse, Tunisie" data-en="Sousse, Tunisia">
+                            
+                        Sousse, Tunisie
+                        </p>
+                        <a href="https://www.google.com/maps/place/Ste+El+Ezdihar/@35.802055,10.6199302,3391m/data=!3m1!1e3!4m6!3m5!1s0x12fd8b835234c709:0x366a95abdd405cf9!8m2!3d35.8057163!4d10.6176575!16s%2Fg%2F11pbtxqr4c?entry=ttu" target="_blank" class="map-link" data-fr="Voir sur Google Maps" data-en="View on Google Maps">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span data-fr="Voir sur Google Maps" data-en="View on Google Maps">Voir sur Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html> 

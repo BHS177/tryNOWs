@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-fr="Ste El EZDIHAR - Construisez ce qui vous semble juste" data-en="Ste El EZDIHAR - Build what seems right to you">Ste El EZDIHAR - Construisez ce qui vous semble juste</title>
+    <title>Ste El EZDIHAR - Construisez ce qui vous semble juste</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <!-- Loading Screen -->
@@ -40,73 +39,55 @@
                     <button class="language-option" data-lang="en">English</button>
                 </div>
             </div>
-            
-            <!-- Mobile Menu Toggle -->
-            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-        
-        <!-- Mobile Menu Drawer -->
-        <div class="mobile-menu-drawer" aria-hidden="true">
-            <div class="mobile-menu-backdrop"></div>
-            <div class="mobile-menu-content">
-                <div class="mobile-menu-header">
-                    <button class="mobile-menu-close" aria-label="Close mobile menu">
-                        <i class="fas fa-times"></i>
-                    </button>
-                </div>
-                <nav class="mobile-navigation">
-                    <a href="index.html" class="mobile-nav-link active" data-fr="Accueil" data-en="Home">Accueil</a>
-                    <a href="products.html" class="mobile-nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
-                    <a href="about.html" class="mobile-nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
-                    <a href="contact.html" class="mobile-nav-link" data-fr="Contact" data-en="Contact">Contact</a>
-                </nav>
-                <div class="mobile-language-section">
-                    <span class="mobile-language-label" data-fr="Langue" data-en="Language">Langue</span>
-                    <div class="mobile-language-buttons">
-                        <button class="mobile-lang-btn active" data-lang="fr">Français</button>
-                        <button class="mobile-lang-btn" data-lang="en">English</button>
-                    </div>
-                </div>
-            </div>
         </div>
     </header>
 
     <!-- Main Content Section -->
     <main class="main-content">
-        <!-- Hero Section -->
-        <section class="hero-section">
         <div class="container">
             <!-- Left Content -->
             <div class="left-content">
                 <h1 class="headline" data-fr="Construisez ce qui vous semble juste." data-en="Build what seems right to you.">Construisez ce qui vous semble juste.</h1>
-                    <p class="body-text" data-fr="Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables." data-en="El EZDIHAR Company turns your ambitions into lasting success.">Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables.</p>
-                    <div class="hero-buttons">
-                        <button class="cta-btn primary" data-fr="DISCUTONS →" data-en="LET'S DISCUSS →">DISCUTONS →</button>
+                <p class="body-text" data-fr=" Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables." data-en="El EZDIHAR Company turns your ambitions into lasting success."> Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables.</p>
+                <button class="cta-btn" data-fr="DISCUTONS →" data-en="LET'S DISCUSS →">DISCUTONS →</button>
             </div>
 
-                    <!-- Mobile Slide Button -->
-                    <div class="mobile-slide-button-container">
-                        <div class="mobile-slide-button" id="mobileSlideButton">
-                            <span class="slide-text" data-fr="Glissez vers la droite" data-en="Slide right">Glissez vers la droite </span>
-                            <div class="slide-handle">
-                                <i class="fas fa-arrow-right"></i>
+            <!-- Right Content with 3D House and Cards -->
+            <div class="right-content">
+                <div class="house-rendering">
+                    <!-- 3D House Structure -->
+                    <div class="house">
+                        <div class="house-base"></div>
+                        <div class="house-middle"></div>
+                        <div class="house-top"></div>
+                        <div class="house-windows">
+                            <div class="window-row-1">
+                                <div class="window"></div>
+                                <div class="window"></div>
+                                <div class="window"></div>
+                            </div>
+                            <div class="window-row-2">
+                                <div class="window"></div>
+                                <div class="window"></div>
+                                <div class="window"></div>
                             </div>
                         </div>
+                        <div class="house-balcony">
+                            <div class="balcony-floor"></div>
+                            <div class="balcony-railing"></div>
+                        </div>
+                        <div class="house-door"></div>
                     </div>
                 </div>
 
-                <!-- Right Content with Project Cards -->
-                <div class="right-content">
+                <!-- Project Cards -->
                 <div class="project-cards">
                     <div class="project-card latest">
                         <div class="card-image">
                             <img src="latest-achievement.jpg" alt="Latest Achievement" class="project-photo">
                         </div>
-                            <div class="card-text" data-fr="Dernière réalisation" data-en="Latest achievement">Dernière réalisation</div>
+                        <div class="card-text" data-fr="Derniere realisation " data-en="Latest achievement ">Dernière réalisation</div>
+                        
                     </div>
                     
                     <div class="project-card next" onclick="window.location.href='next-project.html'">
@@ -117,307 +98,14 @@
                             <div class="card-text" data-fr="Prochain projet →" data-en="Next project →">Prochain projet →</div>
                             <div class="card-details">
                                 <div class="project-name" data-fr="Villa moderne" data-en="Modern villa">Villa moderne</div>
-                                    <div class="project-location" data-fr="Belgique" data-en="Belgium">Belgique</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Company Highlights Section -->
-        <section class="highlights-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" data-fr="Pourquoi Choisir El EZDIHAR ?" data-en="Why Choose El EZDIHAR?">Pourquoi Choisir El EZDIHAR ?</h2>
-                    <p class="section-subtitle" data-fr="L'excellence dans chaque détail, l'innovation dans chaque projet" data-en="Excellence in every detail, innovation in every project">L'excellence dans chaque détail, l'innovation dans chaque projet</p>
-                </div>
-                
-                <div class="highlights-grid">
-                    <div class="highlight-card">
-                        <div class="highlight-icon">
-                            <i class="fas fa-medal"></i>
-                        </div>
-                        <h3 data-fr="Excellence Garantie" data-en="Guaranteed Excellence">Excellence Garantie</h3>
-                        <p data-fr="Plus de 20 ans d'expérience dans la construction de qualité supérieure" data-en="Over 20 years of experience in superior quality construction">Plus de 20 ans d'expérience dans la construction de qualité supérieure</p>
-                    </div>
-                    
-                    <div class="highlight-card">
-                        <div class="highlight-icon">
-                            <i class="fas fa-lightbulb"></i>
-                        </div>
-                        <h3 data-fr="Innovation Continue" data-en="Continuous Innovation">Innovation Continue</h3>
-                        <p data-fr="Technologies et matériaux de pointe pour des résultats exceptionnels" data-en="Cutting-edge technologies and materials for exceptional results">Technologies et matériaux de pointe pour des résultats exceptionnels</p>
-                    </div>
-                    
-                    <div class="highlight-card">
-                        <div class="highlight-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <h3 data-fr="Respect des Délais" data-en="Deadline Respect">Respect des Délais</h3>
-                        <p data-fr="Livraison dans les temps avec une planification rigoureuse" data-en="On-time delivery with rigorous planning">Livraison dans les temps avec une planification rigoureuse</p>
-                    </div>
-                    
-                    <div class="highlight-card">
-                        <div class="highlight-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3 data-fr="Équipe Expérimentée" data-en="Experienced Team">Équipe Expérimentée</h3>
-                        <p data-fr="Professionnels qualifiés et passionnés par leur métier" data-en="Qualified professionals passionate about their craft">Professionnels qualifiés et passionnés par leur métier</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Statistics Section -->
-        <section class="stats-section">
-            <div class="container">
-                <div class="stats-grid">
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="150">0</div>
-                        <div class="stat-label" data-fr="Projets Réalisés" data-en="Completed Projects">Projets Réalisés</div>
-                    </div>
-                    
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="25">0</div>
-                        <div class="stat-label" data-fr="Années d'Expérience" data-en="Years of Experience">Années d'Expérience</div>
-                    </div>
-                    
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="98">0</div>
-                        <div class="stat-label" data-fr="% Clients Satisfaits" data-en="% Satisfied Clients">% Clients Satisfaits</div>
-                    </div>
-                    
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="500">0</div>
-                        <div class="stat-label" data-fr="Familles Heureuses" data-en="Happy Families">Familles Heureuses</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Overview Section -->
-        <section class="services-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" data-fr="Nos Services Principaux" data-en="Our Main Services">Nos Services Principaux</h2>
-                    <p class="section-subtitle" data-fr="Des solutions complètes pour tous vos besoins de construction" data-en="Complete solutions for all your construction needs">Des solutions complètes pour tous vos besoins de construction</p>
-                </div>
-                
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-image">
-                            <i class="fas fa-door-open"></i>
-                        </div>
-                        <h3 data-fr="Portes & Fenêtres" data-en="Doors & Windows">Portes & Fenêtres</h3>
-                        <p data-fr="Installation et rénovation de portes et fenêtres de haute qualité" data-en="Installation and renovation of high-quality doors and windows">Installation et rénovation de portes et fenêtres de haute qualité</p>
-                        <a href="products.html" class="service-link" data-fr="En savoir plus →" data-en="Learn more →">En savoir plus →</a>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-image">
-                            <i class="fas fa-building"></i>
-                        </div>
-                        <h3 data-fr="Construction Résidentielle" data-en="Residential Construction">Construction Résidentielle</h3>
-                        <p data-fr="Maisons et villas personnalisées selon vos rêves" data-en="Custom homes and villas according to your dreams">Maisons et villas personnalisées selon vos rêves</p>
-                        <a href="products.html" class="service-link" data-fr="En savoir plus →" data-en="Learn more →">En savoir plus →</a>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-image">
-                            <i class="fas fa-tools"></i>
-                        </div>
-                        <h3 data-fr="Rénovation" data-en="Renovation">Rénovation</h3>
-                        <p data-fr="Transformation complète de vos espaces existants" data-en="Complete transformation of your existing spaces">Transformation complète de vos espaces existants</p>
-                        <a href="products.html" class="service-link" data-fr="En savoir plus →" data-en="Learn more →">En savoir plus →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section class="testimonials-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" data-fr="Ce que disent nos clients" data-en="What our clients say">Ce que disent nos clients</h2>
-                    <p class="section-subtitle" data-fr="Témoignages de satisfaction de nos clients fidèles" data-en="Satisfaction testimonials from our loyal clients">Témoignages de satisfaction de nos clients fidèles</p>
-                </div>
-                
-                <div class="testimonials-carousel">
-                    <div class="testimonials-track">
-                        <!-- First set of testimonials -->
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""El EZDIHAR a transformé notre maison de rêve en réalité. L'équipe est professionnelle, ponctuelle et le résultat dépasse nos attentes. Je recommande vivement !"" data-en=""El EZDIHAR transformed our dream home into reality. The team is professional, punctual and the result exceeds our expectations. I highly recommend!""">"El EZDIHAR a transformé notre maison de rêve en réalité. L'équipe est professionnelle, ponctuelle et le résultat dépasse nos attentes. Je recommande vivement !"</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">SM</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Sarah Martin" data-en="Sarah Martin">Sarah Martin</div>
-                                    <div class="author-location" data-fr="Tunis, Tunisie" data-en="Tunis, Tunisia">Tunis, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Excellente qualité de travail et respect des délais. Mohamed et son équipe ont fait un travail remarquable sur notre villa. Très satisfait du résultat final."" data-en=""Excellent work quality and respect for deadlines. Mohamed and his team did remarkable work on our villa. Very satisfied with the final result.""">"Excellente qualité de travail et respect des délais. Mohamed et son équipe ont fait un travail remarquable sur notre villa. Très satisfait du résultat final."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">AB</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Ahmed Ben Ali" data-en="Ahmed Ben Ali">Ahmed Ben Ali</div>
-                                    <div class="author-location" data-fr="Sousse, Tunisie" data-en="Sousse, Tunisia">Sousse, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Un service client exceptionnel et une expertise technique de haut niveau. Ils ont su comprendre nos besoins et les réaliser parfaitement."" data-en=""Exceptional customer service and high-level technical expertise. They understood our needs and implemented them perfectly.""">"Un service client exceptionnel et une expertise technique de haut niveau. Ils ont su comprendre nos besoins et les réaliser parfaitement."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">MF</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Marie Fontaine" data-en="Marie Fontaine">Marie Fontaine</div>
-                                    <div class="author-location" data-fr="Paris, France" data-en="Paris, France">Paris, France</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Additional testimonials -->
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Construction de qualité exceptionnelle ! L'équipe d'El EZDIHAR a respecté tous nos délais et notre budget. Notre nouvelle maison est magnifique."" data-en=""Exceptional quality construction! El EZDIHAR's team respected all our deadlines and budget. Our new house is beautiful.""">"Construction de qualité exceptionnelle ! L'équipe d'El EZDIHAR a respecté tous nos délais et notre budget. Notre nouvelle maison est magnifique."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">KL</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Karim Lahmar" data-en="Karim Lahmar">Karim Lahmar</div>
-                                    <div class="author-location" data-fr="Hammamet, Tunisie" data-en="Hammamet, Tunisia">Hammamet, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Rénovation parfaite de notre appartement. Les finitions sont impeccables et l'équipe a été très professionnelle du début à la fin."" data-en=""Perfect renovation of our apartment. The finishes are impeccable and the team was very professional from start to finish.""">"Rénovation parfaite de notre appartement. Les finitions sont impeccables et l'équipe a été très professionnelle du début à la fin."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">NS</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Nadia Slim" data-en="Nadia Slim">Nadia Slim</div>
-                                    <div class="author-location" data-fr="Monastir, Tunisie" data-en="Monastir, Tunisia">Monastir, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Installation de portes et fenêtres de très haute qualité. Le service après-vente est également excellent. Je recommande vivement !"" data-en=""Installation of very high quality doors and windows. The after-sales service is also excellent. I highly recommend!""">"Installation de portes et fenêtres de très haute qualité. Le service après-vente est également excellent. Je recommande vivement !"</p>
-                            <div class="testimonial-author">
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Rachid Ben Salem" data-en="Rachid Ben Salem">Rachid Ben Salem</div>
-                                    <div class="author-location" data-fr="Nabeul, Tunisie" data-en="Nabeul, Tunisia">Nabeul, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Projet de construction complexe réalisé dans les délais. L'équipe d'El EZDIHAR a fait preuve d'un professionnalisme remarquable."" data-en=""Complex construction project completed on time. El EZDIHAR's team demonstrated remarkable professionalism.""">"Projet de construction complexe réalisé dans les délais. L'équipe d'El EZDIHAR a fait preuve d'un professionnalisme remarquable."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">MT</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Mariem Trabelsi" data-en="Mariem Trabelsi">Mariem Trabelsi</div>
-                                    <div class="author-location" data-fr="Sfax, Tunisie" data-en="Sfax, Tunisia">Sfax, Tunisie</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""Excellente communication et transparence tout au long du projet. Le résultat final dépasse nos attentes. Merci El EZDIHAR !"" data-en=""Excellent communication and transparency throughout the project. The final result exceeds our expectations. Thank you El EZDIHAR!""">"Excellente communication et transparence tout au long du projet. Le résultat final dépasse nos attentes. Merci El EZDIHAR !"</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">JD</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Jean Dubois" data-en="Jean Dubois">Jean Dubois</div>
-                                    <div class="author-location" data-fr="Lyon, France" data-en="Lyon, France">Lyon, France</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Duplicate first testimonials for seamless loop -->
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="testimonial-text" data-fr=""El EZDIHAR a transformé notre maison de rêve en réalité. L'équipe est professionnelle, ponctuelle et le résultat dépasse nos attentes. Je recommande vivement !"" data-en=""El EZDIHAR transformed our dream home into reality. The team is professional, punctual and the result exceeds our expectations. I highly recommend!""">"El EZDIHAR a transformé notre maison de rêve en réalité. L'équipe est professionnelle, ponctuelle et le résultat dépasse nos attentes. Je recommande vivement !"</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">SM</div>
-                                <div class="author-info">
-                                    <div class="author-name" data-fr="Sarah Martin" data-en="Sarah Martin">Sarah Martin</div>
-                                    <div class="author-location" data-fr="Tunis, Tunisie" data-en="Tunis, Tunisia">Tunis, Tunisie</div>
-                                </div>
+                                <div class="project-location" data-fr="Belgique" data-en="Belgium">Belgium</div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        </section>
-
-        
     </main>
-
     <script src="script.js"></script>
 </body>
 </html> 
